@@ -261,7 +261,7 @@ Chloe is being interviewed by Senior Officer Garrick Rook.
 	* *What do you believe happened? You said this seems unfamiliar to you as Earth, but only as you last saw it.*
 		* Unfortunately, my programming doesn't allow for sufficient speculation. However, it's possible that the malfunction may have caused a catastrophic failure that left Earth this way.
 	* *How long were you gone from Earth?*
-		* 50 years, 7 months, 30 days, and 6 minutes.
+		* 16 years, 7 months, 30 days, and 6 hours.
 	* *I can tell you that in that time, nothing has significantly changed other than the resolution of the recent war in the North or some clashes in other territories. I have never heard of the IGF, I'm sorry.*
 		* It is strange that no one appears to know or recognize the IGF. The IGF is a universally-recognized body wherever they go.
 	* *Do you have reason to believe other IGF personnel could be somewhere on Earth?*
